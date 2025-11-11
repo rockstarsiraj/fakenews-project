@@ -1,0 +1,138 @@
+General container styling
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+.whole{
+  background-image: url("https://cdn.pixabay.com/photo/2022/05/02/17/13/fake-news-7170087_640.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: conic-gradient(#4f46e5, #818cf8, #c7d2fe);
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Heading and subtitle */
+h1 {
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-weight: 500;
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+  color: #555;
+}
+
+/* Form inputs */
+form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  text-align: left;
+  color: #444;
+}
+
+textarea#newsText {
+  width: 100%;
+  min-height: 120px;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  resize: vertical;
+  outline-color: #3498db;
+  transition: border-color 0.3s ease;
+}
+
+textarea#newsText:focus {
+  border-color: #3498db;
+}
+
+/* File input */
+input[type="file"] {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Submit button */
+button#submitBtn {
+  background-color: #3498db;
+  color: white;
+  font-weight: 700;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+  box-shadow: 0 4px 10px rgba(52, 152, 219, 0.4);
+}
+
+button#submitBtn:hover {
+  background-color: #2573b8;
+}
+
+/* Prediction result card */
+#resultCard {
+  margin-top: 32px;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #eef4fb;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+#resultCard p {
+  margin: 0;
+}
+
+/* Loader - spinner animation */
+.loader {
+  border: 8px solid #f3f3f3;
+  border-top: 8px solid #3498db;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+  display: block;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Spinner animation keyframes */
+@keyframes spin {
+  0% { transform: rotate(0deg);}
+  100% { transform: rotate(360deg);}
+}
+
+/* Image preview styling */
+#imgPreview {
+  max-width: 200px;
+  max-height: 150px;
+  margin: 18px auto 24px;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  object-fit: contain;
+}
